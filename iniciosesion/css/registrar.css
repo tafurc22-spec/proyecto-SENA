@@ -1,0 +1,66 @@
+body{
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("img/resgistro.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.caja{
+  background: white;
+  width: 350px;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+h2{
+  text-align: center;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.input-box{
+  margin-bottom: 15px;
+}
+
+.input-box label{
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #333;
+}
+
+.input-box input{
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+button{
+  width: 100%;
+  padding: 12px;
+  background: purple;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover{
+  background: darkmagenta;
+}
+
+.texto{
+  text-align: center;
+  margin-top: 15px;
+  color: #666;
+}
